@@ -1,0 +1,14 @@
+# Core versions recorded in the original working environment (Nov 2026)
+harmonica==0.7.0
+verde==1.9.0
+
+# Other packages used by the scripts. The original .venv was not available
+# to freeze from, so these are pinned to current compatible releases.
+numpy==2.5.5
+scipy==1.18.1
+xarray==2026.9.0
+pyproj==3.8.0
+matplotlib==3.11.2
+rasterio==1.5.2
+Pillow==13.0.0
+ppigrf==2.1.0

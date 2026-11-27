@@ -1,0 +1,13 @@
+data/
+*.nc
+*.grd
+*.gxf
+*.zip
+geology_src/
+lit/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.tif
+*.docx
+.DS_Store
