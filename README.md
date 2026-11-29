@@ -4,6 +4,8 @@ In 2024 I mapped a small box near Bode Saadu, on the Share sheet, for my BSc, us
 
 One honest finding sits at the centre of this work: **my thesis window lies entirely inside a no-data block in the new survey file.** The nearest new measurements start about 18 km to the south and east. This is not a redo of that BSc project. It is a careful look at Ilorin and Share where the new data actually exists, plus a clear picture of the gap.
 
+**Read the article on Medium:** [A geophysicist walks Nigeria's new national airborne survey](https://baheet.medium.com/a-geophysicist-walks-nigerias-new-national-airborne-survey-e84bbdb7122a)
+
 The longer writeup is in [`WRITEUP.md`](WRITEUP.md). Processing notes, seam tests and literature already on the shelf are in [`METHODS.md`](METHODS.md).
 
 ![Stitched residual TMI of sheets 223 Ilorin and 202 Share, with the 2024 BSc window marked inside the grey no-data block in the north-west](figures/fig08_tmi_bsc2024_window.png)
