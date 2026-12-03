@@ -130,16 +130,17 @@ shifted or asymmetric.
 These results should be described as consistent with earlier work, not as new findings.
 
 - **NE–SW fabric / lineaments** along gneiss–migmatite–quartzite/schist contacts around Ilorin
-  were already described from aeromagnetic data by Issa et al. (2019), *Tectonic and structural
-  analysis of the Migmatite–Gneiss–Quartzite complex of Ilorin area from aeromagnetic data*,
-  NRIAG J. Astron. Geophys. https://doi.org/10.1080/20909977.2019.1615795
-- **Ring-like magnetic low "Q"** (Issa et al. 2019) at ≈ 699 039 E / 892 747 N (UTM 31N), near
+  were already described from aeromagnetic data by Balogun (2019):
+  Balogun, O. B. (2019). Tectonic and structural analysis of the Migmatite–Gneiss–Quartzite
+  complex of Ilorin area from aeromagnetic data. NRIAG Journal of Astronomy and Geophysics,
+  8(1), 22–33. doi:10.1080/20909977.2019.1615795
+- **Ring-like magnetic low "Q"** (Balogun 2019) at ≈ 699 039 E / 892 747 N (UTM 31N), near
   Ila-Orangun, with no surface expression. The maps in this repository show a clear circular
-  low at that location and label it "Q (Issa et al. 2019)". It is Issa's Q, not a new feature.
+  low at that location and label it "Q (Balogun 2019)". It is Balogun's Q, not a new feature.
   This writeup uses the published location and the abstract; it does not add a new interpretation
   of Q.
 - **Depth to basement / source depths under Ilorin are already published**, including:
-  - Issa et al. 2019 (spectral, ≈0.43–0.47 km over the western two-thirds of their area).
+  - Balogun (2019) (spectral, ≈0.43–0.47 km over the western two-thirds of their area).
   - *Aeromagnetic perspectives on basement morphology and depth beneath Ilorin metropolis,
     Southwestern Nigeria*, DUJOPAS (sheet 223). https://www.ajol.info/index.php/dujopas/article/view/309399
   - *Estimation of the magnetic depth … over Ilorin*, Trans. NAMP (sheet 223).

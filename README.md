@@ -14,7 +14,7 @@ The longer writeup is in [`WRITEUP.md`](WRITEUP.md). Processing notes, seam test
 
 ![Tilt-derivative overview of the Ilorin–Share stitch](figures/fig03_tilt_hero.png)
 
-*Fig. 3 — Tilt derivative (after a 400 m low-pass) over the area the new survey actually covers. Grey is no-data, including the north-west hole on sheet 202. The ring-shaped low labelled Q was already described by Issa et al. (2019).*
+*Fig. 3 — Tilt derivative (after a 400 m low-pass) over the area the new survey actually covers. Grey is no-data, including the north-west hole on sheet 202. The ring-shaped low labelled Q was already described by Balogun (2019).*
 
 ![Radiometric ternary beside the published NGSA Kwara State geology map](figures/fig11_ternary_vs_ngsa_geology.png)
 
@@ -94,11 +94,16 @@ All thirteen published figures are in [`figures/`](figures/). A suggested readin
 
 ## What this is not
 
-- **Not a discovery.** The strong NE–SW fabric around Ilorin and the ring-shaped magnetic low near Ila-Orangun (labelled "Q (Issa et al. 2019)" on the maps) were already described by Issa et al. (2019). Depth to basement under Ilorin has already been published several times. A combined magnetic and radiometric study of sheet 223 already exists ([doi:10.66922/jmg.v59n2.002](https://doi.org/10.66922/jmg.v59n2.002)).
+- **Not a discovery.** The strong NE–SW fabric around Ilorin and the ring-shaped magnetic low near Ila-Orangun (labelled "Q (Balogun 2019)" on the maps) were already described by Balogun (2019). Depth to basement under Ilorin has already been published several times. A combined magnetic and radiometric study of sheet 223 already exists ([doi:10.66922/jmg.v59n2.002](https://doi.org/10.66922/jmg.v59n2.002)).
 - **No mineral targets.** Official prospectivity work for this region already exists. I am showing structure, coverage and open methods only.
 - **Not a reinterpretation of the grey block**, and not a redo of my thesis window. There is still no new-survey data inside that box.
 
 What is offered here is narrower: an open, reproducible stitch of Ilorin and Share, an honest map of where the new data does and does not exist, a clear reason for not using RTP at this latitude, and a scale-aware check of the radiometrics against NGSA's geology.
+
+## Corrections
+
+3 Dec 2026: the 2019 NRIAG paper was previously misattributed to “Issa et al.”; it is by O. B. Balogun.
+
 
 ## Credits
 

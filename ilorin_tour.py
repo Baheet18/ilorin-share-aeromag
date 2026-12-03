@@ -51,7 +51,7 @@ CREDIT = ("Data: NGSA / MinDiver high-resolution airborne survey (World Bank-sup
 
 to_utm = pyproj.Transformer.from_crs("EPSG:4326", CRS_UTM, always_xy=True)
 ILORIN = to_utm.transform(4.55, 8.50)              # approx. city centre (lon, lat)
-ISSA_Q = (699039.0, 892747.0)                      # ring-like low "Q", Issa et al. 2019 (UTM 31N)
+BALOGUN_Q = (699039.0, 892747.0)                      # ring-like low "Q", Balogun (2019) (UTM 31N)
 
 # Geomagnetic field at the survey (IGRF-13 via ppigrf, ~2022, 8.5N 4.75E): I ≈ -8.4°, D ≈ -1.0°.
 INC, DEC = -8.4, -1.0
@@ -225,8 +225,8 @@ def furniture(ax, g, title, seam=True, q=True, scalebar=True, graticule=True, la
     ax.plot(*ILORIN, marker="*", ms=11, mfc="gold", mec="k", mew=0.8, zorder=5)
     ax.text(ILORIN[0] + 1200, ILORIN[1] - 1500, "Ilorin", fontsize=8, weight="bold", path_effects=halo, zorder=5)
     if q:
-        ax.plot(*ISSA_Q, marker="o", ms=11, mfc="none", mec="k", mew=1.0, zorder=5)
-        ax.text(ISSA_Q[0] - 1500, ISSA_Q[1] + 2500, "Q (Issa et al. 2019)", fontsize=6, ha="right",
+        ax.plot(*BALOGUN_Q, marker="o", ms=11, mfc="none", mec="k", mew=1.0, zorder=5)
+        ax.text(BALOGUN_Q[0] - 1500, BALOGUN_Q[1] + 2500, "Q (Balogun 2019)", fontsize=6, ha="right",
                 path_effects=halo, zorder=5)
     if scalebar:
         x0, y0 = ext[0] + 3000, ext[2] + 3000

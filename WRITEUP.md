@@ -107,8 +107,7 @@ data inside it to compare.
 ## 6. What this is *not*
 
 - **Not a discovery.** The strong NE–SW fabric around Ilorin and the ring-shaped magnetic low near
-  Ila-Orangun (labelled "Q (Issa et al. 2019)" on my maps) were already described by Issa et al.
-  (2019). Depth to basement under Ilorin has already been published several times. The new sheet
+  Ila-Orangun (labelled "Q (Balogun 2019)" on my maps) were already described by Balogun (2019). Depth to basement under Ilorin has already been published several times. The new sheet
   223 data has already been processed in published work too, including a combined magnetic and
   radiometric study.
 - **No mineral targets.** Official prospectivity work for this region already exists (NGSA/Beak
